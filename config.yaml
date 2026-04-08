@@ -1,0 +1,28 @@
+# 模型配置
+model:
+  scale: 2                # 默认超分倍数（2x/4x）
+  tile: 256               # 分块大小（防止显存溢出）
+  tile_pad: 10
+  pre_pad: 0
+  half: true              # 开启 FP16 加速
+  trt_enable: true        # 开启 TensorRT 加速（默认开启）
+  model_path: "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth"
+
+# 路径配置
+path:
+  input_dir: "inputs"
+  output_dir: "outputs"
+  log_dir: "logs"
+  weights_dir: "weights"
+
+# 视频配置
+video:
+  fps: auto               # 自动获取输入视频 FPS
+  fourcc: "mp4v"          # 输出视频编码
+  max_batch_size: 4       # 批量推理大小（加速用）
+
+# 界面配置
+webui:
+  title: "Jason Boyの视频画质增强修复系统"
+  server_name: "0.0.0.0"  # 局域网可访问
+  server_port: 7860

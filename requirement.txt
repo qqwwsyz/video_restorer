@@ -1,0 +1,10 @@
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python
+basicsr
+realesrgan
+numpy
+tqdm
+pillow
+gradio==3.44.0
+pyyaml
